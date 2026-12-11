@@ -1,0 +1,54 @@
+contacto.html
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo Cosmos | Inicio</title>
+    <style>
+        body { background-color: #111827; color: #f9fafb; font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; text-align: center; }
+        nav { background-color: #1f2937; padding: 15px; border-bottom: 3px solid #f59e0b; }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 30px; }
+        nav a { color: #fbbf24; text-decoration: none; font-weight: bold; font-size: 16px; }
+        nav a:hover { color: #ffffff; }
+        main { max-width: 850px; margin: 30px auto; padding: 20px; }
+        h1 { color: #fbbf24; font-size: 32px; margin-bottom: 8px; }
+        img { border-radius: 12px; border: 2px solid #f59e0b; margin: 20px 0; }
+        .destacados { display: inline-block; text-align: left; background-color: #1f2937; padding: 20px 35px; border-radius: 12px; }
+        .destacados li { margin: 8px 0; }
+        footer { background-color: #1f2937; color: #9ca3af; padding: 15px; margin-top: 40px; border-top: 1px solid #374151; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="info.html">Información</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Museo Cosmos</h1>
+        <p>Explora los secretos del universo y la ciencia en un solo lugar.</p>
+
+        <img src="img/banner.gif" width="450" alt="Banner animado del Museo Cosmos">
+
+        <div>
+            <ul class="destacados">
+                <li>🪐 Planetario digital con proyección en 360 grados.</li>
+                <li>🚀 Réplicas reales de naves y trajes espaciales.</li>
+                <li>🔬 Talleres interactivos de astronomía para todas las edades.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Museo Cosmos · Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

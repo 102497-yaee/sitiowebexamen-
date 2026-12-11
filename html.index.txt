@@ -1,0 +1,132 @@
+HTML
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lumina Store | Información</title>
+    <style>
+        body {
+            background-color: #f0f4f8;
+            color: #1e293b;
+            font-family: Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            background-color: #1e40af;
+            padding: 16px;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 22px;
+        }
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        h1, h2 {
+            color: #2563eb;
+            text-align: center;
+            margin-top: 30px;
+        }
+        ul.datos {
+            width: 55%;
+            margin: 25px auto;
+        }
+        table {
+            width: 65%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #94a3b8;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #1e40af;
+            color: #ffffff;
+        }
+        iframe {
+            display: block;
+            margin: 25px auto;
+        }
+        a.externo {
+            display: block;
+            text-align: center;
+            color: #2563eb;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        footer {
+            background-color: #1e40af;
+            color: white;
+            text-align: center;
+            padding: 16px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="info.html">Información</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <h1>Datos Clave de Lumina Store</h1>
+
+    <ul class="datos">
+        <li>Fundada en 2023 por artesanos y diseñadores locales.</li>
+        <li>Más de 4,500 pedidos entregados en todo el país.</li>
+        <li>Uso exclusivo de cerámicas, textiles y papel reciclado.</li>
+        <li>Empaques 100 % biodegradables libres de plástico.</li>
+        <li>Colecciones nuevas cada cambio de temporada.</li>
+    </ul>
+
+    <h2>Ficha Técnica de Productos</h2>
+
+    <table>
+        <tr>
+            <th>Producto</th>
+            <th>Material Principal</th>
+            <th>Tiempo de Elaboración</th>
+        </tr>
+        <tr>
+            <td>Taza cerámica</td>
+            <td>Barro esmaltado</td>
+            <td>3 días</td>
+        </tr>
+        <tr>
+            <td>Libreta artesanal</td>
+            <td>Papel algodón reciclado</td>
+            <td>2 días</td>
+        </tr>
+        <tr>
+            <td>Alfombra tejida</td>
+            <td>Fibra natural de yute</td>
+            <td>5 días</td>
+        </tr>
+    </table>
+
+    <h2>Proceso Artesanal</h2>
+    <iframe width="400" height="225" src="https://www.youtube.com/embed/aqz-KE-bpKQ" title="Video Lumina Store" frameborder="0" allowfullscreen></iframe>
+
+    <a href="https://www.archdaily.mx/" target="_blank" class="externo">Conoce más sobre diseño sustentable ↗</a>
+
+    <footer>
+        <p>&copy; 2026 Lumina Store. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
